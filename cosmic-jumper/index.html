@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Cosmic Jumper - Space Adventure</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="gameCanvas"></canvas>
+      <div id="ui">
+        <div id="score">Score: 0</div>
+        <div id="combo" class="hidden">Combo: x1</div>
+        <div id="abilities">
+          <div class="ability" id="dash-indicator">
+            <span>⚡ DASH</span>
+            <div class="cooldown-bar"></div>
+          </div>
+          <div class="ability" id="jump-indicator">
+            <span>🚀 JUMP</span>
+            <div class="charges">●</div>
+          </div>
+        </div>
+      </div>
+      <div id="start-screen" class="screen">
+        <h1>🌌 COSMIC JUMPER 🌌</h1>
+        <p class="subtitle">An Intergalactic Adventure</p>
+        <div class="controls-info">
+          <h3>Controls:</h3>
+          <p>← → Arrow Keys or A/D - Move</p>
+          <p>SPACE - Double Jump (in air)</p>
+          <p>SHIFT - Dash (cooldown 2s)</p>
+          <p>Mobile: Tilt device to move</p>
+        </div>
+        <div class="features">
+          <h3>✨ Features:</h3>
+          <ul>
+            <li>🧲 Magnetic platforms</li>
+            <li>🌀 Teleport portals</li>
+            <li>⚡ Power-ups and abilities</li>
+            <li>🎯 Combo multipliers</li>
+            <li>🌈 Dynamic cosmic zones</li>
+          </ul>
+        </div>
+        <button id="start-button" class="game-button">START GAME</button>
+      </div>
+      <div id="game-over-screen" class="screen hidden">
+        <h1>GAME OVER</h1>
+        <p id="final-score">Score: 0</p>
+        <p id="high-score">High Score: 0</p>
+        <button id="restart-button" class="game-button">PLAY AGAIN</button>
+      </div>
+      <div id="pause-screen" class="screen hidden">
+        <h1>PAUSED</h1>
+        <button id="resume-button" class="game-button">RESUME</button>
+        <button id="quit-button" class="game-button">QUIT</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
